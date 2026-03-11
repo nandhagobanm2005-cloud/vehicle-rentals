@@ -1,0 +1,80 @@
+========================================================================
+  NANDHA RENTAL VEHICLE — LIVE BOOKINGS LOG
+  Last updated : 2026-03-05  23:03:39
+  Total entries: 6
+  Active       : 1
+  Returned     : 5
+========================================================================
+
+------------------------------------------------------------------------
+  [01]  Booking ID : B7857196   |   🔴 ACTIVE
+------------------------------------------------------------------------
+  Customer     : nandha
+  Phone        : 785764798
+  Vehicle      : Maruti Swift Dzire  [C001]  (2022)
+  Type/Detail  : Petrol | AC | 5 seats | ₹1,200/day
+  Rental Period: 2026-03-05  →  2026-03-08  (3 day(s))
+  Base Cost    : ₹4,200.00
+  Due Back     : 2026-03-08
+  Est. Total   : ₹4,200.00
+
+------------------------------------------------------------------------
+  [02]  Booking ID : B151C19B   |   ✅ RETURNED
+------------------------------------------------------------------------
+  Customer     : nandha
+  Phone        : N/A
+  Vehicle      : Maruti Swift Dzire  [C001]  (2022)
+  Type/Detail  : Petrol | AC | 5 seats | ₹1,200/day
+  Rental Period: 2026-03-05  →  2026-03-08  (3 day(s))
+  Base Cost    : ₹4,200.00
+  Returned On  : 2026-03-05
+  FINAL TOTAL  : ₹4,200.00
+
+------------------------------------------------------------------------
+  [03]  Booking ID : A9F8B132   |   ✅ RETURNED
+------------------------------------------------------------------------
+  Customer     : nandha
+  Phone        : 8056444300
+  Vehicle      : Hyundai Creta  [C002]  (2023)
+  Type/Detail  : Diesel | AC | 5 seats | ₹2,200/day
+  Rental Period: 2026-03-05  →  2026-03-08  (3 day(s))
+  Base Cost    : ₹7,200.00
+  Returned On  : 2026-03-05
+  FINAL TOTAL  : ₹7,200.00
+
+------------------------------------------------------------------------
+  [04]  Booking ID : 4D28A891   |   ✅ RETURNED
+------------------------------------------------------------------------
+  Customer     : nandha
+  Phone        : N/A
+  Vehicle      : KTM Duke 390  [B002]  (2023)
+  Type/Detail  : 390cc | Sport | ₹1,100/day
+  Rental Period: 2026-03-05  →  2026-03-08  (3 day(s))
+  Base Cost    : ₹3,300.00
+  Returned On  : 2026-03-05
+  FINAL TOTAL  : ₹3,300.00
+
+------------------------------------------------------------------------
+  [05]  Booking ID : FB4C18D5   |   ✅ RETURNED
+------------------------------------------------------------------------
+  Customer     : nandha
+  Phone        : 8056444300
+  Vehicle      : Royal Enfield Classic 350  [B001]  (2022)
+  Type/Detail  : 350cc | Cruiser | ₹900/day
+  Rental Period: 2026-03-05  →  2026-03-08  (3 day(s))
+  Base Cost    : ₹2,700.00
+  Returned On  : 2026-03-05
+  FINAL TOTAL  : ₹2,700.00
+
+------------------------------------------------------------------------
+  [06]  Booking ID : F2D64345   |   ✅ RETURNED
+------------------------------------------------------------------------
+  Customer     : nandha
+  Phone        : 8056444300
+  Vehicle      : Royal Enfield Himalayan  [B005]  (2023)
+  Type/Detail  : 411cc | Adventure | ₹1,300/day
+  Rental Period: 2026-03-05  →  2026-03-08  (3 day(s))
+  Base Cost    : ₹3,900.00
+  Returned On  : 2026-03-05
+  FINAL TOTAL  : ₹3,900.00
+

@@ -1,0 +1,78 @@
+==============================================================
+  NANDHA RENTAL VEHICLE — BOOKING RECORD
+==============================================================
+  Booking ID    : B151C19B
+  Date Created  : 2026-03-05
+  Customer Name : nandha
+  Phone         : N/A
+  Vehicle       : Maruti Swift Dzire (2022) [C001]
+  Type          : Car — Petrol | AC | 5 seats
+  Rental Start  : 2026-03-05
+  Rental End    : 2026-03-08
+  Duration      : 3 day(s)
+  Estimated Cost: ₹4,200.00
+  Status        : ACTIVE
+==============================================================
+
+==============================================================
+  NANDHA RENTAL VEHICLE — BOOKING RECORD
+==============================================================
+  Booking ID    : A9F8B132
+  Date Created  : 2026-03-05
+  Customer Name : nandha
+  Phone         : 8056444300
+  Vehicle       : Hyundai Creta (2023) [C002]
+  Type          : Car — Diesel | AC | 5 seats
+  Rental Start  : 2026-03-05
+  Rental End    : 2026-03-08
+  Duration      : 3 day(s)
+  Estimated Cost: ₹7,200.00
+  Status        : ACTIVE
+==============================================================
+
+==============================================================
+  NANDHA RENTAL VEHICLE — RETURN RECORD
+==============================================================
+  Booking ID    : A9F8B132
+  Customer Name : nandha
+  Phone         : 8056444300
+  Vehicle       : Hyundai Creta [C002]
+  Rental Period : 2026-03-05 → 2026-03-08
+  Actual Return : 2026-03-05
+  Overdue Days  : None
+  Base Cost     : ₹7,200.00
+  FINAL TOTAL   : ₹7,200.00
+  Status        : RETURNED
+==============================================================
+
+==============================================================
+  NANDHA RENTAL VEHICLE — RETURN RECORD
+==============================================================
+  Booking ID    : B151C19B
+  Customer Name : nandha
+  Phone         : N/A
+  Vehicle       : Maruti Swift Dzire [C001]
+  Rental Period : 2026-03-05 → 2026-03-08
+  Actual Return : 2026-03-05
+  Overdue Days  : None
+  Base Cost     : ₹4,200.00
+  FINAL TOTAL   : ₹4,200.00
+  Status        : RETURNED
+==============================================================
+
+==============================================================
+  NANDHA RENTAL VEHICLE — BOOKING RECORD
+==============================================================
+  Booking ID    : B7857196
+  Date Created  : 2026-03-05
+  Customer Name : nandha
+  Phone         : 785764798
+  Vehicle       : Maruti Swift Dzire (2022) [C001]
+  Type          : Car — Petrol | AC | 5 seats
+  Rental Start  : 2026-03-05
+  Rental End    : 2026-03-08
+  Duration      : 3 day(s)
+  Estimated Cost: ₹4,200.00
+  Status        : ACTIVE
+==============================================================
+
